@@ -153,7 +153,7 @@ def show_qt_dialog(func_count):
         return None
 
 
-class MyPlugin(idaapi.plugin_t):
+class FunctionStringAssociatePlugin(idaapi.plugin_t):
     flags = idaapi.PLUGIN_UNL
     comment = "Function String Associate plugin"
     help = "Extracts strings from each function and adds them as function comments"
@@ -217,13 +217,13 @@ class MyPlugin(idaapi.plugin_t):
 
 
 def PLUGIN_ENTRY():
-    return MyPlugin()  # type: ignore[call-arg]
+    return FunctionStringAssociatePlugin()  # type: ignore[call-arg]
 
 
 if __name__ == "__main__":
     # This allows running the plugin directly from the command line for testing.
     # In IDA, it will be loaded as a plugin and PLUGIN_ENTRY() will be called.
-    plugin = MyPlugin()
+    plugin = FunctionStringAssociatePlugin()
     plugin.init()
     plugin.run(0)
     plugin.term()

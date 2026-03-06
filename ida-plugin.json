@@ -2,7 +2,7 @@
   "IDAMetadataDescriptorVersion": 1,
   "plugin": {
     "name": "function-string-associate",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "entryPoint": "function_string_associate.py",
     "idaVersions": [
       "9.0",

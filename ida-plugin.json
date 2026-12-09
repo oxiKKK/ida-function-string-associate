@@ -2,13 +2,15 @@
   "IDAMetadataDescriptorVersion": 1,
   "plugin": {
     "name": "function-string-associate",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "entryPoint": "function_string_associate.py",
     "idaVersions": [
       "9.0",
       "9.1",
       "9.2",
-      "9.3"
+      "9.3",
+      "9.4",
+      "9.5"
     ],
     "description": "Auto-generates function comments from referenced string literals",
     "license": "UNLICENSED",
